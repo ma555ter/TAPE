@@ -1,0 +1,19 @@
+{
+  "title": "TAPE: 21-Level Mobius Glyph Tape, Phase Synchronization Core, and Gardiner Hieroglyphic Mappings",
+  "upload_type": "software",
+  "description": "Foundational mathematical core and template implementing the 21-level Mobius Glyph Tape (3972 active nodes), multi-cycle phase synchronization (LCM = 333,648 ticks), and Gardiner Egyptian Hieroglyphic tables.",
+  "creators": [
+    {
+      "name": "ma555ter"
+    }
+  ],
+  "keywords": [
+    "Mobius topology",
+    "Fibonacci cascade",
+    "phase synchronization",
+    "Egyptian hieroglyphs",
+    "Gardiner sign list",
+    "discrete mathematics"
+  ],
+  "license": "MIT"
+}
