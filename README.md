@@ -32,3 +32,21 @@ sync = CycleSynchronizer(tape)
 print(sync.state_at_tick(333648))     # Full absolute resonance at node 1 (L_-10, '+')
 print(get_gardiner_triad(1, 1))       # [S34 (ꜥnḫ), R11 (ḏd), S40 (wꜣs)]
 ```
+
+## CLI Export & Inspection
+
+Export tables to CSV or JSON, or inspect any tick directly from the command line:
+
+```bash
+# Export 21-level Mobius pyramid
+python -m src.cli export-levels --format csv -o exports/levels.csv
+
+# Export all 78 Gardiner signs (L_0 .. L_8)
+python -m src.cli export-gardiner --format json -o exports/gardiner_78.json
+
+# Export all 332 resonance checkpoints across the 333,648-tick period
+python -m src.cli export-resonances --step 1008 --format csv -o exports/resonances.csv
+
+# Inspect exact state and Gardiner glyph at tick 3894 (L_0 start)
+python -m src.cli tick 3894
+```

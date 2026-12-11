@@ -89,3 +89,23 @@ def test_tick_to_gardiner_sign_resolution():
     assert s_l_minus_4.level_label == "L_-4"
     assert s_l_minus_4.hieroglyph is None
     assert s_l_minus_4.macro_class["sector"] == 1
+
+def test_cli_exports(tmp_path):
+    from src.cli import main
+
+    lvl_file = tmp_path / "levels.json"
+    main(["export-levels", "--format", "json", "-o", str(lvl_file)])
+    assert lvl_file.exists()
+    assert '"cumulative": 3972' in lvl_file.read_text(encoding="utf-8")
+
+    grd_file = tmp_path / "gardiner.csv"
+    main(["export-gardiner", "--format", "csv", "-o", str(grd_file)])
+    assert grd_file.exists()
+    lines = grd_file.read_text(encoding="utf-8-sig").strip().splitlines()
+    assert len(lines) == 79  # 1 header + 78 signs
+
+    res_file = tmp_path / "resonances.csv"
+    main(["export-resonances", "--step", "1008", "--format", "csv", "-o", str(res_file)])
+    assert res_file.exists()
+    res_lines = res_file.read_text(encoding="utf-8-sig").strip().splitlines()
+    assert len(res_lines) == 333  # 1 header + 332 points (0, 1008, ..., 333648)
