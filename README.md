@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org10.5281/zenodo.25083256.svg)](https://doi.org10.5281/zenodo.25083256)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25083256.svg)](https://doi.org/10.5281/zenodo.25083256) [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25083134.svg)](https://doi.org/10.5281/zenodo.25083134)
 
 # TAPE (Glyph Tape)
 

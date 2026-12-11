@@ -11,3 +11,6 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25083256
     description: Zenodo archive for release v1.1.2
+  - type: doi
+    value: 10.5281/zenodo.25083134
+    description: Zenodo Concept DOI (always resolves to the latest version)
