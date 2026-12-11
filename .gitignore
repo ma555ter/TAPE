@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.aux
+*.log
+*.out
+*.pdf
+*.toc
+.venv/
