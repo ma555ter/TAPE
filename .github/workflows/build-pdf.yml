@@ -1,4 +1,4 @@
-name: Build Preprint PDF
+name: Build & Release Preprint PDF
 
 on:
   push:
@@ -6,7 +6,12 @@ on:
     paths:
       - 'papers/**'
       - '.github/workflows/build-pdf.yml'
+    tags:
+      - 'v*'
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build_latex:
@@ -30,3 +35,10 @@ jobs:
         with:
           name: mobius-glyph-tape-preprint
           path: papers/main.pdf
+
+      - name: Publish PDF to GitHub Release on Tag
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: papers/main.pdf
+          generate_release_notes: true
