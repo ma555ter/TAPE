@@ -1,0 +1,32 @@
+name: Build Preprint PDF
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'papers/**'
+      - '.github/workflows/build-pdf.yml'
+  workflow_dispatch:
+
+jobs:
+  build_latex:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Compile papers/main.tex to PDF
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: main.tex
+          working_directory: papers
+          extra_system_packages: |
+            texlive-lang-cyrillic
+            texlive-fonts-recommended
+            texlive-latex-extra
+
+      - name: Upload compiled PDF artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: mobius-glyph-tape-preprint
+          path: papers/main.pdf
