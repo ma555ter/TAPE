@@ -109,3 +109,11 @@ def test_cli_exports(tmp_path):
     assert res_file.exists()
     res_lines = res_file.read_text(encoding="utf-8-sig").strip().splitlines()
     assert len(res_lines) == 333  # 1 header + 332 points (0, 1008, ..., 333648)
+def test_html_visualizer_generation(tmp_path):
+from src.cli import main
+html_file = tmp_path / "mobius_tape.html"
+main(["export-html", "-o", str(html_file)])
+assert html_file.exists()
+content = html_file.read_text(encoding="utf-8")
+assert "MOBIUS GLYPH TAPE" in content
+assert '"total_nodes": 3972' in content
