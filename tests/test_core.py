@@ -51,3 +51,24 @@ def test_1008_boundaries_and_shift():
     assert bounds[1]["level"] == "L_-9"   # Node 2016
     assert bounds[2]["level"] == "L_-7"   # Node 3024
     assert bounds[2]["remaining_nodes"] == 948  # 3972 - 3024 = 948 shift
+
+
+def test_gardiner_tables_and_triads():
+    from src.core.gardiner import (
+        UNILATERAL_L0,
+        BILATERAL_L1,
+        MACRO_CLASSES_L_MINUS_4,
+        get_gardiner_triad,
+    )
+
+    assert len(UNILATERAL_L0) == 24
+    assert len(BILATERAL_L1) == 21
+    assert len(MACRO_CLASSES_L_MINUS_4) == 7
+    assert sum(c["capacity"] for c in MACRO_CLASSES_L_MINUS_4) == 168
+
+    # Check triad decomposition (24 = 8 * 3, 21 = 7 * 3)
+    t0_1 = get_gardiner_triad(0, 1)
+    assert [s.gardiner_code for s in t0_1] == ["G1", "M17", "Z4"]
+
+    t1_1 = get_gardiner_triad(1, 1)
+    assert [s.gardiner_code for s in t1_1] == ["S34", "R11", "S40"]
