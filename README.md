@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org10.5281/zenodo.25083256.svg)](https://doi.org10.5281/zenodo.25083256)
+
 # TAPE (Glyph Tape)
 
 A foundational mathematical core and template repository implementing the **21-level Mobius Glyph Tape** (\(L_{-10} \dots L_{10}\), 3972 active nodes), **multi-cycle phase synchronization** (LCM = 333,648 ticks), and **Gardiner Egyptian Hieroglyphic mappings**.

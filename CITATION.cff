@@ -7,3 +7,7 @@ authors:
   - alias: ma555ter
 license: MIT
 repository-code: "https://github.com"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25083256
+    description: Zenodo archive for release v1.1.2
