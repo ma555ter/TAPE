@@ -365,12 +365,12 @@ draw();
 
 """
 def export_mobius_html(output_path: str = "exports/mobius_tape.html", tape: MobiusGlyphTape = None) -> str:
-"""Generates a standalone interactive 3D/2D HTML visualization of the Mobius Glyph Tape."""
+    """Generates a standalone interactive 3D/2D HTML visualization of the Mobius Glyph Tape."""
 parent = os.path.dirname(output_path)
 if parent:
-os.makedirs(parent, exist_ok=True)
+    os.makedirs(parent, exist_ok=True)
 payload = build_visualization_payload(tape)
 html_content = HTML_TEMPLATE.replace("PAYLOAD_JSON", json.dumps(payload, ensure_ascii=False))
 with open(output_path, "w", encoding="utf-8") as f:
-f.write(html_content)
+    f.write(html_content)
 return output_path

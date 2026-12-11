@@ -1,7 +1,7 @@
 """
 Glyph Tape: Gardiner Hieroglyphic Tables
 Complete sign mappings for the Mobius Glyph Tape:
-- L_0  (24 unilateral signs, 8 triads)
+    - L_0  (24 unilateral signs, 8 triads)
 - L_1  (21 bilateral signs, 7 triads, F_8)
 - L_2  (13 trilateral phonograms, F_7)
 - L_3  (8 core logograms / ideograms, F_6)
@@ -166,15 +166,16 @@ MACRO_CLASSES_L_MINUS_4 = [
 
 
 def get_level_signs(level: int) -> List[HieroglyphSign]:
-"""Returns all concrete Gardiner signs mapped to level L_0 .. L_8."""
-if level not in LEVEL_SIGN_REGISTRY:
-raise ValueError("Concrete sign tables are defined for levels 0..8 (L_0 .. L_8).")
-return LEVEL_SIGN_REGISTRY[level]
+    """Returns all concrete Gardiner signs mapped to level L_0 .. L_8."""
+    if level not in LEVEL_SIGN_REGISTRY:
+        raise ValueError("Concrete sign tables are defined for levels 0..8 (L_0 .. L_8).")
+    return LEVEL_SIGN_REGISTRY[level]
+
 def get_gardiner_triad(level: int, triad_index: int) -> List[HieroglyphSign]:
-"""Returns a 3-sign triad from L_0 (1..8) or L_1 (1..7)."""
-if level not in (0, 1):
-raise ValueError("Detailed 3-sign triads are defined for level 0 (L_0) and level 1 (L_1).")
-result = [s for s in LEVEL_SIGN_REGISTRY[level] if s.triad == triad_index]
-if not result:
-raise ValueError(f"Invalid triad_index {triad_index} for level {level}.")
-return result
+    """Returns a 3-sign triad from L_0 (1..8) or L_1 (1..7)."""
+    if level not in (0, 1):
+        raise ValueError("Detailed 3-sign triads are defined for level 0 (L_0) and level 1 (L_1).")
+    result = [s for s in LEVEL_SIGN_REGISTRY[level] if s.triad == triad_index]
+    if not result:
+        raise ValueError(f"Invalid triad_index {triad_index} for level {level}.")
+    return result
