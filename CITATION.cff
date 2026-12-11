@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software or mathematical model, please cite it as below."
 title: "TAPE (Mobius Glyph Tape)"
-version: 1.1.0
+version: 1.1.2
 date-released: 2026-12-11
 authors:
   - alias: ma555ter
