@@ -57,3 +57,35 @@ assert len(MACRO_CLASSES_L_MINUS_4) == 7
 assert sum(c["capacity"] for c in MACRO_CLASSES_L_MINUS_4) == 168
 assert [s.gardiner_code for s in get_gardiner_triad(0, 1)] == ["G1", "M17", "Z4"]
 assert [s.gardiner_code for s in get_gardiner_triad(1, 1)] == ["S34", "R11", "S40"]
+
+def test_tick_to_gardiner_sign_resolution():
+    sync = CycleSynchronizer()
+
+    # Node 3895 (0-based tick 3894) is the 1st sign of L_0: G1 (Egyptian vulture)
+    s_l0_first = sync.state_at_tick(3894)
+    assert s_l0_first.pyramid_node == 3895
+    assert s_l0_first.level_label == "L_0"
+    assert s_l0_first.orientation == "+"
+    assert s_l0_first.reading_polarity == "direct"
+    assert s_l0_first.hieroglyph is not None
+    assert s_l0_first.hieroglyph.gardiner_code == "G1"
+
+    # Node 3919 (0-based tick 3918) is the 1st sign of L_1: S34 (Ankh)
+    s_l1_first = sync.state_at_tick(3918)
+    assert s_l1_first.pyramid_node == 3919
+    assert s_l1_first.level_label == "L_1"
+    assert s_l1_first.hieroglyph.gardiner_code == "S34"
+
+    # Node 3972 on the back side '-' (tick = 3972 + 3971 = 7943) is L_8 prime sign N5 (mirrored)
+    s_l8_back = sync.state_at_tick(7943)
+    assert s_l8_back.pyramid_node == 3972
+    assert s_l8_back.level_label == "L_8"
+    assert s_l8_back.orientation == "-"
+    assert s_l8_back.reading_polarity == "mirrored"
+    assert s_l8_back.hieroglyph.gardiner_code == "N5"
+
+    # Node 3499 (0-based tick 3498) is the start of L_-4 (Macro-class sector 1)
+    s_l_minus_4 = sync.state_at_tick(3498)
+    assert s_l_minus_4.level_label == "L_-4"
+    assert s_l_minus_4.hieroglyph is None
+    assert s_l_minus_4.macro_class["sector"] == 1
