@@ -6,6 +6,7 @@ on:
     paths:
       - 'papers/**'
       - '.github/workflows/build-pdf.yml'
+  create:
     tags:
       - 'v*'
   workflow_dispatch:
@@ -37,7 +38,7 @@ jobs:
           path: papers/main.pdf
 
       - name: Publish PDF to GitHub Release on Tag
-        if: startsWith(github.ref, 'refs/tags/v')
+        if: github.ref_type == 'tag' && startsWith(github.ref_name, 'v')
         uses: softprops/action-gh-release@v2
         with:
           files: papers/main.pdf
