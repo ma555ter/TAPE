@@ -1,9 +1,34 @@
 # TAPE (Glyph Tape)
 
-A template repository for foundational math core, symbolic algebra, and theoretical research.
+A foundational mathematical core and template repository implementing the **21-level Mobius Glyph Tape** (\(L_{-10} \dots L_{10}\), 3972 active nodes), **multi-cycle phase synchronization** (LCM = 333,648 ticks), and **Gardiner Egyptian Hieroglyphic mappings**.
 
-## Structure
-- `src/core/` — Core mathematical definitions, symmetries, and invariants.
-- `papers/` — LaTeX manuscripts and preprints.
-- `notebooks/` — Symbolic and numerical experiments.
-- `tests/` — Automated verification of mathematical invariants.
+## Architecture & Modules
+
+* `src/core/tape.py` — **MobiusGlyphTape**: 21-level pyramid structure (\(L_{-10} \dots L_{10}\)) folded around the central pivot L₀ = 24, antipodal section mapping (\(L_{-k} \leftrightarrow L_k\)), and 40-step double-period Mobius traversal (7944 node states).
+* `src/core/cycles.py` — **CycleSynchronizer**: phase coupling of the 6 internal cycles (3, 7, 21, 24, 168, 504 → 1008) with the 3972-node pyramid over the 333,648-tick absolute resonance period.
+* `src/core/gardiner.py` — **Gardiner Hieroglyphic Tables**: complete Unicode mappings, transliterations, and triad decompositions for L₀ (24 unilateral signs), \(L_1 \dots L_8\) (54 signs of the core Fibonacci cascade), and L₋₄ (7 × 24 = 168 thematic macro-classes).
+* `docs/SPECIFICATION.md` — Complete mathematical and hieroglyphic specification tables.
+* `tests/test_core.py` — Automated `pytest` suite verifying all structural invariants, node ranges, resonance ticks, and sign counts.
+
+## Quick Start
+
+```bash
+pip install -r requirements.txt
+PYTHONPATH=. pytest
+```
+
+### Example Usage
+
+```python
+from src.core.tape import MobiusGlyphTape
+from src.core.cycles import CycleSynchronizer
+from src.core.gardiner import get_gardiner_triad
+
+tape = MobiusGlyphTape()
+print(tape.total_active_nodes)        # 3972
+print(tape.antipodal_section(8))      # L_-8 (504) <-> L_8 (1), density = 505
+
+sync = CycleSynchronizer(tape)
+print(sync.state_at_tick(333648))     # Full absolute resonance at node 1 (L_-10, '+')
+print(get_gardiner_triad(1, 1))       # [S34 (ꜥnḫ), R11 (ḏd), S40 (wꜣs)]
+```
