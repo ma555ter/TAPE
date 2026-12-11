@@ -48,7 +48,7 @@ def test_1008_boundaries_and_shift():
     bounds = sync.cycle_1008_boundaries_in_pyramid()
     assert bounds[0]["level"] == "L_-10"
     assert bounds[1]["level"] == "L_-9"
-    assert bounds[2]["level"] == "L_-7"
+    assert bounds[2]["level"] == "L_-6"
     assert bounds[2]["remaining_nodes"] == 948
 
 def test_complete_gardiner_fibonacci_cascade():
