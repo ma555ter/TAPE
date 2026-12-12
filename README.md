@@ -1,54 +1,43 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25083256.svg)](https://doi.org/10.5281/zenodo.25083256) [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25083134.svg)](https://doi.org/10.5281/zenodo.25083134)
+# TAPE · Through the Looking-Glass
 
-# TAPE (Glyph Tape)
+> *"The rule is, jam to-morrow and jam yesterday—but never jam to-day."* — **Lewis Carroll**
 
-A foundational mathematical core and template repository implementing the **21-level Mobius Glyph Tape** (\(L_{-10} \dots L_{10}\), 3972 active nodes), **multi-cycle phase synchronization** (LCM = 333,648 ticks), and **Gardiner Egyptian Hieroglyphic mappings**.
+A conceptual-mathematical exploration of discrete punched tapes, Mobius topology, coaxial synchronization keys, ancient modular architectures, and recursive phase cycles (`Babylon !i Armageddon`), developed in dialogue with Google AI Assistant.
 
-## Architecture & Modules
+---
 
-* `src/core/tape.py` — **MobiusGlyphTape**: 21-level pyramid structure (\(L_{-10} \dots L_{10}\)) folded around the central pivot L₀ = 24, antipodal section mapping (\(L_{-k} \leftrightarrow L_k\)), and 40-step double-period Mobius traversal (7944 node states).
-* `src/core/cycles.py` — **CycleSynchronizer**: phase coupling of the 6 internal cycles (3, 7, 21, 24, 168, 504 → 1008) with the 3972-node pyramid over the 333,648-tick absolute resonance period.
-* `src/core/gardiner.py` — **Gardiner Hieroglyphic Tables**: complete Unicode mappings, transliterations, and triad decompositions for L₀ (24 unilateral signs), \(L_1 \dots L_8\) (54 signs of the core Fibonacci cascade), and L₋₄ (7 × 24 = 168 thematic macro-classes).
-* `docs/SPECIFICATION.md` — Complete mathematical and hieroglyphic specification tables.
-* `tests/test_core.py` — Automated `pytest` suite verifying all structural invariants, node ranges, resonance ticks, and sign counts.
+## Dialogue Archive (`/dialogue`)
 
-## Quick Start
+### I. Punched Tape & Mobius Topology
+* [01. Daniil Kharms — "Million"](dialogue/01_kharms_million.md)
+* [02. Punched Tape](dialogue/02_punched_tape.md)
+* [03. Two Detachments as a Punched Tape](dialogue/03_two_detachments_as_tape.md)
+* [04. Counter-Moving Detachments](dialogue/04_counter_moving_detachments.md)
+* [05. Turning on the Square](dialogue/05_turning_on_the_square.md)
+* [06. Mobius Strip Topology](dialogue/06_mobius_strip_topology.md)
+* [07. Parity Symmetry & Self-Clocking](dialogue/07_equal_symmetry_and_self_clocking.md)
 
-```bash
-pip install -r requirements.txt
-PYTHONPATH=. pytest
-```
+### II. Giza Geometry & Hieroglyphic Encoding
+* [08. Moving to Giza](dialogue/08_giza_pyramids_transition.md)
+* [09. Geometry & Proportions of the Pyramids](dialogue/09_giza_geometry_and_proportions.md)
+* [10. Royal Cubit & Seked](dialogue/10_royal_cubit_and_seked.md)
+* [11. Block Lifting & the Grand Gallery Counterweight](dialogue/11_block_lifting_and_grand_gallery.md)
+* [12. Cardinal Alignment by the Stars](dialogue/12_cardinal_alignment_by_stars.md)
+* [13. Hieroglyphic Punched Tape](dialogue/13_hieroglyphic_punched_tape.md)
+* [14. Start Point, Turning Point & One Key](dialogue/14_start_turning_and_one_key.md)
 
-### Example Usage
+### III. Cycle Mathematics, Quantum Reduction & Operator `!i`
+* [15. Cycle Coincidence Mathematics & State Matrix](dialogue/15_cycle_coincidence_and_state_matrix.md)
+* [16. Exact Match for Kharms's Number (801,040)](dialogue/16_exact_match_kharms_801040.md)
+* [17. Command Tape Principle & Conditional Branching](dialogue/17_command_tape_and_branching.md)
+* [18. Ultimate Reduction: One Byte, One Bit, One Quantum](dialogue/18_reduction_byte_bit_quantum.md)
+* [19. Nature, Fibonacci Rabbits & Max Planck](dialogue/19_nature_rabbits_and_planck.md)
+* [20. Entropy Arrow, the Present & "Babylon !i Armageddon"](dialogue/20_entropy_present_and_babylon_armageddon.md)
+* [21. Formalizing Operator `!i` & Pisano Period 360](dialogue/21_operator_not_i_and_pisano_360.md)
+* [22. Conceptual-Mathematical Synthesis: Specification](dialogue/22_model_specification_and_hieroglyphs.md)
 
-```python
-from src.core.tape import MobiusGlyphTape
-from src.core.cycles import CycleSynchronizer
-from src.core.gardiner import get_gardiner_triad
-
-tape = MobiusGlyphTape()
-print(tape.total_active_nodes)        # 3972
-print(tape.antipodal_section(8))      # L_-8 (504) <-> L_8 (1), density = 505
-
-sync = CycleSynchronizer(tape)
-print(sync.state_at_tick(333648))     # Full absolute resonance at node 1 (L_-10, '+')
-print(get_gardiner_triad(1, 1))       # [S34 (ꜥnḫ), R11 (ḏd), S40 (wꜣs)]
-```
-
-## CLI Export & Inspection
-
-Export tables to CSV or JSON, or inspect any tick directly from the command line:
-
-```bash
-# Export 21-level Mobius pyramid
-python -m src.cli export-levels --format csv -o exports/levels.csv
-
-# Export all 78 Gardiner signs (L_0 .. L_8)
-python -m src.cli export-gardiner --format json -o exports/gardiner_78.json
-
-# Export all 332 resonance checkpoints across the 333,648-tick period
-python -m src.cli export-resonances --step 1008 --format csv -o exports/resonances.csv
-
-# Inspect exact state and Gardiner glyph at tick 3894 (L_0 start)
-python -m src.cli tick 3894
-```
+### IV. Semitic Compression, Torah Scroll & The Triad
+* [23. Semitic Writing & Counting Systems](dialogue/23_semitic_writing_and_counting.md)
+* [24. Mathematics of the Triconsonantal Root & Gematria](dialogue/24_triconsonantal_root_and_gematria.md)
+* [25. The Torah Scroll & Masoretic Checksums](dialogue/25_torah_scroll_and_masoretic_checksums.md)
+* [26. The Triad, Entropy Arrow, Mobius Loop & Fibonacci Scaling](dialogue/26_triad_entropy_mobius_fibonacci.md)
