@@ -6,8 +6,8 @@ authors:
   - alias: "ma555ter"
     name: "ma555ter"
   - name: "Google AI Assistant (Conceptual Co-Synthesis)"
-version: "1.0.0"
-date-released: "2026-12-12"
+version: "1.2.0"
+date-released: "2026-12-13"
 license: "CC-BY-4.0"
 repository-code: "https://github.com"
 keywords:

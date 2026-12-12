@@ -51,10 +51,16 @@ A conceptual-mathematical exploration of discrete punched tapes, Mobius topology
 * [30. Expert Round IV: Noel Constant & The 168-Bit (21-Byte) Machine Tape](dialogue/30_noel_constant_and_168bit_tape.md)
 
 ## Source Implementations (`/src`)
+* [`src/cell_not_i.asm`](src/cell_not_i.asm) — Reentrant branchless x86-64 cell `!i` (`ecx` parity, `mod 4`, zero `.bss`)
 * [`src/tape_cycle.py`](src/tape_cycle.py) — Coaxial multi-strip synchronization engine (`LCM = 801,040`, Pisano `360`, operator `!i`)
 * [`src/mobius_strip.py`](src/mobius_strip.py) — Single Mobius punched strip trace from Start (`0`) to Seam (`2L = 80`)
 * [`src/mobius_tape.asm`](src/mobius_tape.asm) — Full x86-64 NASM kernel with `int 3` breakpoint at `!i`
 * [`src/mobius_168.asm`](src/mobius_168.asm) & [`src/mobius_168.bin`](src/mobius_168.bin) — Exact 168-bit (21-byte) machine-code ribbon
+
+## Trilogy Database (`/trilogy`)
+* [`trilogy/TRILOGY.md`](trilogy/TRILOGY.md) — *Babylon !i Armageddon · Observer Edition* (3 volumes, 12 chapters with epigraphs and `!i` context links)
+* [`trilogy/babylon_armageddon.db`](trilogy/babylon_armageddon.db) — Relational SQLite database (`volumes`, `chapters`, `cell_trace`)
+* [`trilogy/trilogy_db.json`](trilogy/trilogy_db.json) — Structured JSON export of the trilogy and register state trace
 
 ---
 
