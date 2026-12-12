@@ -1,5 +1,7 @@
 # TAPE · Through the Looking-Glass
 
+[![DOI](https://zenodo.org)](https://doi.org)
+
 > *"The rule is, jam to-morrow and jam yesterday—but never jam to-day."* — **Lewis Carroll**
 
 A conceptual-mathematical exploration of discrete punched tapes, Mobius topology, coaxial synchronization keys, ancient modular architectures, and recursive phase cycles (`Babylon !i Armageddon`), developed in dialogue with Google AI Assistant.
