@@ -1,0 +1,218 @@
+{
+  "title": "Babylon !i Armageddon — Observer Edition",
+  "cell_schema": [
+    "phase",
+    "mod_4",
+    "direction",
+    "entropy_arrow",
+    "next_unpack",
+    "next_archive",
+    "turns_to_close",
+    "closed"
+  ],
+  "volumes": [
+    {
+      "id": 1,
+      "code": "BABYLON",
+      "title": "Tom I. BABYLON (Unpack / Forward)",
+      "cell_direction": 0,
+      "entropy_arrow": 0,
+      "epigraph": "In the beginning was one bit, and the sysadmin said: Let there be production—unaware that forty boys and forty girls were about to DDoS the square."
+    },
+    {
+      "id": 2,
+      "code": "OBSERVING_NOT_I",
+      "title": "Tom II. OBSERVING !i (Breakpoint int 3 / Twist)",
+      "cell_direction": 0,
+      "entropy_arrow": 1,
+      "epigraph": "The whole difference between a chronicle and a tragedy lies in one extra bit (2B || !2B). One bit merely ticks; two bits trigger int 3 and stare into the debugger."
+    },
+    {
+      "id": 3,
+      "code": "ARMAGEDDON",
+      "title": "Tom III. ARMAGEDDON (Archive / Backward)",
+      "cell_direction": 1,
+      "entropy_arrow": 1,
+      "epigraph": "When turns_to_close hits zero, Armageddon does not burn the server room—it simply sets closed = 1, returns eax = 1, and politely frees the memory."
+    }
+  ],
+  "chapters": [
+    {
+      "id": "1.1",
+      "volume_id": 1,
+      "mod_4": 0,
+      "title": "Kharms Punched Tape & mod_4 Cadence",
+      "cell_field": "+4 mod_4",
+      "epigraph": "One, two, three, four—if you lack a sprocket track, march in formation until you hit EOF.",
+      "summary": "Self-clocking base-4 cadence (40 + 40 = 80) scaling into register overflow 801,040 before OOM Killer intervenes.",
+      "not_i_link": "!i -> Links to 2.1 via Mobius 40->80 loop closure."
+    },
+    {
+      "id": "1.2",
+      "volume_id": 1,
+      "mod_4": 1,
+      "title": "Stone Mainframe of Giza",
+      "cell_field": "+0 phase",
+      "epigraph": "Ancient Egyptians knew no trigonometry, yet aligned Khufu within 3 arcminutes—mostly because a seked bug got the architect bricked into the wall.",
+      "summary": "Royal cubit (7x4=28 digits), water-trench leveling, Grand Gallery 27-slot counterweight, and directional hieroglyphic matrices.",
+      "not_i_link": "!i -> Links to 2.3 via modular constants and 360-degree star geometry."
+    },
+    {
+      "id": "1.3",
+      "volume_id": 1,
+      "mod_4": 2,
+      "title": "Fibonacci Rabbits & Planck Ultraviolet Cutoff",
+      "cell_field": "+16 next_unpack",
+      "epigraph": "Exponential rabbit growth looks brilliant right up to tick 30 (832,040), when Max Planck walks into the server room and pulls the power cord.",
+      "summary": "L-system 0->1, 1->10 as a biological shift register halted by Planck quantum h and Landauer heat dissipation.",
+      "not_i_link": "!i -> Links to 2.3 via Gaussian lattice Z[i] and Pisano period collapse."
+    },
+    {
+      "id": "1.4",
+      "volume_id": 1,
+      "mod_4": 3,
+      "title": "Torah Scroll as a Compressed Sinew Backup",
+      "cell_field": "+20 next_archive",
+      "epigraph": "When the Giza stone datacenter became too heavy to migrate, the backup was compressed to 22 consonants, stripped of vowels to save bandwidth, and sealed with Masoretic CRC.",
+      "summary": "Triconsonantal roots (22^3), modulo-9 gematria checksums, and the dual-roller scroll closing Lamed + Beth into Lev (Heart).",
+      "not_i_link": "!i -> Links to 3.1 via the Stone-Scroll-Runtime dematerialization triad."
+    },
+    {
+      "id": "2.1",
+      "volume_id": 2,
+      "mod_4": 0,
+      "title": "Mobius Topology & The 168-Bit (21-Byte) Skeleton",
+      "cell_field": "ecx = phase & 1",
+      "epigraph": "If you glue a ribbon with a 180-degree twist, it gets a single surface—and a guaranteed paper jam at 0x0E: FF C2 if you forget to grease the shafts.",
+      "summary": "21-byte x86-64 machine tape with twin 0xFF hinge bytes and Einstein critique of absolute coaxial simultaneity.",
+      "not_i_link": "!i -> Links to 3.2 via Noel Constant 21-byte ticker interpretation."
+    },
+    {
+      "id": "2.2",
+      "volume_id": 2,
+      "mod_4": 1,
+      "title": "The Art of Branchless: One ECX Rules Them All",
+      "cell_field": "xor [rdi+12], ecx",
+      "epigraph": "A real admin does not write if-else—he executes neg edx and xor so the CPU branch predictor never realizes it was just turned inside out.",
+      "summary": "Reentrant 32-byte cell_i without .bss, index addressing [rdi + rcx*4 + 16], and parity-driven entropy inversion.",
+      "not_i_link": "!i -> Links to 3.1 via branchless (-phase) & 3 backward unwinding."
+    },
+    {
+      "id": "2.3",
+      "volume_id": 2,
+      "mod_4": 2,
+      "title": "Operator !i on Gaussian Lattice & Pisano 360",
+      "cell_field": "Omega(z) = -i * conj(z)",
+      "epigraph": "Multiply reality by -i and conjugate: if your bank balance goes negative, you are not broke—you just entered Quadrant III.",
+      "summary": "Anti-unitary reflection on Z[i] preserving F_{2n-1} norm and collapsing LCM(80,17,19,31)=801,040 into Pisano circle 360.",
+      "not_i_link": "!i -> Links to 3.3 via 360 == 0 cyclic recurrence."
+    },
+    {
+      "id": "2.4",
+      "volume_id": 2,
+      "mod_4": 3,
+      "title": "Cosmological Clock Lambda & Footer Password",
+      "cell_field": "z = D(1 - i)",
+      "epigraph": "These violent delights have violent ends ©—not poetry, just a sysadmin warning that high amplitude D in production triggers an equal -iD wake-up call at 3 AM.",
+      "summary": "Gardiner hieroglyphic encoding of z = D(1 - i), Einstein vacuum clock Lambda, and x86 int 3 breakpoint awareness.",
+      "not_i_link": "!i -> Links to 3.4 via final return opcode 0xC3."
+    },
+    {
+      "id": "3.1",
+      "volume_id": 3,
+      "mod_4": 0,
+      "title": "Backward Pass & Ubik Regression",
+      "cell_field": "neg edx; xor; sub",
+      "epigraph": "If your MacBook suddenly downgrades into a punched-tape teletype and then a clay tablet—do not panic, spray the rack with Ubik and check entropy_arrow.",
+      "summary": "Archive-phase subtraction (-phase) & 3, Dick half-life regression, and Nietzsche Eternal Recurrence.",
+      "not_i_link": "!i -> Links to 1.4 via reverse triad unfolding."
+    },
+    {
+      "id": "3.2",
+      "volume_id": 3,
+      "mod_4": 1,
+      "title": "I/O Asymmetry & Noel Constant Wager",
+      "cell_field": "[rdi + rcx*4 + 16]",
+      "epigraph": "One bit on input, 801,040 states and an on-call migraine on output. Put everything on byte 0x14: C3.",
+      "summary": "Observer read-load problem, Tralfamadorian block time, and Noel Constant blind ribbon execution.",
+      "not_i_link": "!i -> Links to 2.1 via 168-bit transmission payload."
+    },
+    {
+      "id": "3.3",
+      "volume_id": 3,
+      "mod_4": 2,
+      "title": "Wake for EOF: Eternal Return Without Reboot",
+      "cell_field": "dec dword [rdi+24]",
+      "epigraph": "Vonnegut would say So it goes, the White Queen would remind you memory works backwards, and the on-call admin would simply close the ticket.",
+      "summary": "Seamless 360 == 0 boundary where archive closure seeds the next unpack cycle without heat death.",
+      "not_i_link": "!i -> Links to 1.1 via cyclic restart at tick 0."
+    },
+    {
+      "id": "3.4",
+      "volume_id": 3,
+      "mod_4": 3,
+      "title": "Observer Epilogue: 0xC3 (ret)",
+      "cell_field": "closed = 1; eax = 1",
+      "epigraph": "That is all. (EOF, exit code 0, cigar finished.)",
+      "summary": "Final checksum of the TAPE synthesis: 1 bit, 1 law, 1 reentrant cell.",
+      "not_i_link": "!i -> Self-referential closure to Tom I."
+    }
+  ],
+  "cell_trace": [
+    {
+      "step": 0,
+      "phase": 1,
+      "mod_4": 1,
+      "direction": 0,
+      "entropy_arrow": 0,
+      "ecx_parity": 1,
+      "turns_to_close": 3,
+      "closed": 0,
+      "regime": "INIT"
+    },
+    {
+      "step": 1,
+      "phase": 0,
+      "mod_4": 0,
+      "direction": 0,
+      "entropy_arrow": 1,
+      "ecx_parity": 1,
+      "turns_to_close": 2,
+      "closed": 0,
+      "regime": "ACTIVE"
+    },
+    {
+      "step": 2,
+      "phase": 2,
+      "mod_4": 2,
+      "direction": 1,
+      "entropy_arrow": 1,
+      "ecx_parity": 0,
+      "turns_to_close": 1,
+      "closed": 0,
+      "regime": "ACTIVE"
+    },
+    {
+      "step": 3,
+      "phase": 2,
+      "mod_4": 2,
+      "direction": 1,
+      "entropy_arrow": 1,
+      "ecx_parity": 0,
+      "turns_to_close": 0,
+      "closed": 1,
+      "regime": "CLOSED"
+    },
+    {
+      "step": 4,
+      "phase": 2,
+      "mod_4": 2,
+      "direction": 1,
+      "entropy_arrow": 1,
+      "ecx_parity": 0,
+      "turns_to_close": 0,
+      "closed": 1,
+      "regime": "ALREADY_CLOSED"
+    }
+  ]
+}
