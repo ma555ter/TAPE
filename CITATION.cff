@@ -1,18 +1,16 @@
 cff-version: 1.2.0
-message: "If you use or reference this conceptual-mathematical archive, please cite it as below."
-title: "TAPE: Through the Looking-Glass"
-abstract: "A conceptual-mathematical synthesis exploring discrete punched tapes, Mobius topology, coaxial synchronization keys, ancient modular architectures, and recursive phase cycles (Babylon !i Armageddon), developed in dialogue with Google AI Assistant."
+message: "If you use this software or mathematical model, please cite it as below."
+title: "TAPE (Mobius Glyph Tape)"
+version: 1.1.2
+date-released: 2026-12-11
 authors:
-  - alias: "ma555ter"
-    name: "ma555ter"
-  - name: "Google AI Assistant (Conceptual Co-Synthesis)"
-version: "1.2.0"
-date-released: "2026-12-13"
-license: "CC-BY-4.0"
-repository-code: "https://github.com"
-keywords:
-  - "symbolic-logic"
-  - "looking-glass"
-  - "mobius-topology"
-  - "pisano-period"
-  - "conceptual-synthesis"
+  - alias: ma555ter
+license: MIT
+repository-code: "https://github.com{repo}"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25083256
+    description: Zenodo archive for release v1.1.2
+  - type: doi
+    value: 10.5281/zenodo.25083134
+    description: Zenodo Concept DOI (always resolves to the latest version)
