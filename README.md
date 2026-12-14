@@ -1,14 +1,14 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25083256.svg)](https://doi.org/10.5281/zenodo.25083256) [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25083134.svg)](https://doi.org/10.5281/zenodo.25083134)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25199767.svg)](https://doi.org/10.5281/zenodo.25199767) [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25083134.svg)](https://doi.org/10.5281/zenodo.25083134)
 
 # TAPE (Glyph Tape)
 
-A foundational mathematical core and template repository implementing the **21-level Mobius Glyph Tape** (\(L_{-10} \dots L_{10}\), 3972 active nodes), **multi-cycle phase synchronization** (LCM = 333,648 ticks), and **Gardiner Egyptian Hieroglyphic mappings**.
+A foundational mathematical core and template repository implementing the **21-level Mobius Glyph Tape** (\$L_{-10} \dots L_{10}\$, 3972 active nodes), **multi-cycle phase synchronization** (LCM = 333,648 ticks), and **Gardiner Egyptian Hieroglyphic mappings**.
 
 ## Architecture & Modules
 
-* `src/core/tape.py` — **MobiusGlyphTape**: 21-level pyramid structure (\(L_{-10} \dots L_{10}\)) folded around the central pivot L₀ = 24, antipodal section mapping (\(L_{-k} \leftrightarrow L_k\)), and 40-step double-period Mobius traversal (7944 node states).
+* `src/core/tape.py` — **MobiusGlyphTape**: 21-level pyramid structure (\$L_{-10} \dots L_{10}\$) folded around the central pivot L₀ = 24, antipodal section mapping (\$L_{-k} \leftrightarrow L_k\$), and 40-step double-period Mobius traversal (7944 node states).
 * `src/core/cycles.py` — **CycleSynchronizer**: phase coupling of the 6 internal cycles (3, 7, 21, 24, 168, 504 → 1008) with the 3972-node pyramid over the 333,648-tick absolute resonance period.
-* `src/core/gardiner.py` — **Gardiner Hieroglyphic Tables**: complete Unicode mappings, transliterations, and triad decompositions for L₀ (24 unilateral signs), \(L_1 \dots L_8\) (54 signs of the core Fibonacci cascade), and L₋₄ (7 × 24 = 168 thematic macro-classes).
+* `src/core/gardiner.py` — **Gardiner Hieroglyphic Tables**: complete Unicode mappings, transliterations, and triad decompositions for L₀ (24 unilateral signs), $L_1 \dots L_8$ (54 signs of the core Fibonacci cascade), and L₋₄ (7 × 24 = 168 thematic macro-classes).
 * `docs/SPECIFICATION.md` — Complete mathematical and hieroglyphic specification tables.
 * `tests/test_core.py` — Automated `pytest` suite verifying all structural invariants, node ranges, resonance ticks, and sign counts.
 
